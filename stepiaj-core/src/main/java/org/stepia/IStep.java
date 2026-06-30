@@ -21,5 +21,7 @@ public interface IStep {
 
     String getTitle();
 
+    StepState getState();
+
     Action getAction();
 }
