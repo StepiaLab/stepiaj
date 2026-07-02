@@ -15,21 +15,7 @@
  */
 package org.stepia;
 
-/**
- * State model reflecting {@code Step} lifecycle.
- *
- * <p>Acceptable state transitions:</p>
- * <ul>
- *     <li>
- *         {@code CREATED} -> {@code EXECUTING} -> {@code COMPLETED}
- *     </li>
- *     <li>
- *         {@code CREATED} -> {@code COMPLETED}(when current step skipped or blocked due to previous step)
- *     </li>
- * </ul>
- */
-public enum StepState {
-    CREATED,
-    EXECUTING,
-    COMPLETED
+import org.stepia.internal.Node;
+
+public interface ISection extends Node {
 }

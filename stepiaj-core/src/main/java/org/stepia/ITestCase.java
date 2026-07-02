@@ -15,9 +15,11 @@
  */
 package org.stepia;
 
+import org.stepia.internal.Node;
+
 import java.util.List;
 
-public interface ITestCase {
+public interface ITestCase extends Node {
 
     String getId();
 

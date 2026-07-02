@@ -16,4 +16,5 @@
 module stepiaj.core {
     exports org.stepia;
     exports org.stepia.builder;
+    exports org.stepia.internal;
 }

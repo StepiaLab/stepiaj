@@ -16,12 +16,9 @@
 package org.stepia;
 
 import org.stepia.builder.Action;
+import org.stepia.internal.Node;
 
-public interface IStep {
-
-    String getTitle();
-
-    StepState getState();
+public interface IStep extends Node {
 
     Action getAction();
 }
